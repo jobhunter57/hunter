@@ -94,17 +94,7 @@
     "Plaid": [],
     "Ramp": [],
     "Robinhood": [],
-    "Rubrik": [
-      {
-        "category": "Senior Engineering Manager",
-        "company": "Rubrik",
-        "department": "",
-        "location": "Bangalore ",
-        "location_match": true,
-        "title": "Senior Engineering Manager - Dev Platform",
-        "url": "https://www.rubrik.com/company/careers/departments/job.8239039?gh_jid=8239039"
-      }
-    ],
+    "Rubrik": [],
     "Salesloft": [],
     "Shield AI": [],
     "Sierra": [],
@@ -156,5 +146,5 @@
     "Watershed": [],
     "Zoox": []
   },
-  "generated_at": "2026-11-30T01:54:51.577996+00:00"
+  "generated_at": "2026-12-01T02:32:46.372947+00:00"
 }
