@@ -55,17 +55,7 @@
     "MongoDB": [],
     "Notion": [],
     "Nuro": [],
-    "Okta": [
-      {
-        "category": "Senior Engineering Manager",
-        "company": "Okta",
-        "department": "",
-        "location": "Bengaluru",
-        "location_match": true,
-        "title": "Sr Manager, Engineering",
-        "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450555"
-      }
-    ],
+    "Okta": [],
     "Old Mission Capital": [],
     "OpenAI": [],
     "Palantir": [],
@@ -126,5 +116,5 @@
     "Watershed": [],
     "Zoox": []
   },
-  "generated_at": "2026-12-13T13:44:07.764752+00:00"
+  "generated_at": "2026-12-14T14:43:41.614735+00:00"
 }
