@@ -27,7 +27,17 @@
     "CoreWeave": [],
     "Couchbase": [],
     "Cursor": [],
-    "Databricks": [],
+    "Databricks": [
+      {
+        "category": "Senior Engineering Manager",
+        "company": "Databricks",
+        "department": "",
+        "location": "Bengaluru, India",
+        "location_match": true,
+        "title": "Senior Engineering Manager - Backend",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7495457002"
+      }
+    ],
     "Datadog": [],
     "Decagon": [],
     "Discord": [],
@@ -126,5 +136,5 @@
     "Watershed": [],
     "Zoox": []
   },
-  "generated_at": "2026-12-15T19:45:49.457109+00:00"
+  "generated_at": "2026-12-16T11:52:29.297086+00:00"
 }
