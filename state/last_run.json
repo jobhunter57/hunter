@@ -117,15 +117,6 @@
         "category": "Senior Engineering Manager",
         "company": "Twilio",
         "department": "",
-        "location": "Remote - India",
-        "location_match": true,
-        "title": "Senior Engineering Manager (L5)",
-        "url": "https://job-boards.greenhouse.io/twilio/jobs/8001804"
-      },
-      {
-        "category": "Senior Engineering Manager",
-        "company": "Twilio",
-        "department": "",
         "location": "Bengaluru, India",
         "location_match": true,
         "title": "Senior Manager, Software Engineering (L5)",
@@ -136,5 +127,5 @@
     "Watershed": [],
     "Zoox": []
   },
-  "generated_at": "2026-12-18T05:45:35.287119+00:00"
+  "generated_at": "2026-12-19T05:36:58.342029+00:00"
 }
