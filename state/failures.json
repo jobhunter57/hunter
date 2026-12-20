@@ -2,15 +2,10 @@
   "alert_threshold": 3,
   "companies": {
     "Cursor": {
-      "consecutive_failures": 19,
+      "consecutive_failures": 20,
       "last_error": "Ashby fetch failed for 'cursor': 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor (https://api.ashbyhq.com/posting-api/job-board/cursor)",
-      "last_failed_at": "2026-12-19T05:36:58.338663+00:00"
-    },
-    "Palantir": {
-      "consecutive_failures": 1,
-      "last_error": "Lever fetch failed for 'palantir': HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=30) (https://api.lever.co/v0/postings/palantir?mode=json)",
-      "last_failed_at": "2026-12-19T05:36:58.341589+00:00"
+      "last_failed_at": "2026-12-20T05:29:52.330462+00:00"
     }
   },
-  "generated_at": "2026-12-19T05:36:58.342509+00:00"
+  "generated_at": "2026-12-20T05:29:52.335562+00:00"
 }
