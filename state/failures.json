@@ -2,10 +2,10 @@
   "alert_threshold": 3,
   "companies": {
     "Cursor": {
-      "consecutive_failures": 32,
+      "consecutive_failures": 33,
       "last_error": "Ashby fetch failed for 'cursor': 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor (https://api.ashbyhq.com/posting-api/job-board/cursor)",
-      "last_failed_at": "2027-01-01T07:28:06.082447+00:00"
+      "last_failed_at": "2027-01-02T06:56:19.831179+00:00"
     }
   },
-  "generated_at": "2027-01-01T07:28:06.085922+00:00"
+  "generated_at": "2027-01-02T06:56:19.834568+00:00"
 }
